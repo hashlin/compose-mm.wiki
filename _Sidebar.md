@@ -1,4 +1,7 @@
-1. What is Jetpack Compose?
-2. Why is Jetpack Compose invented?
-3. How does Jetpack Compose work?
-4. Getting started with Jetpack Compose
+### 1. Getting Started
+- What is Jetpack Compose?
+- Why is Jetpack Compose invented?
+- How does Jetpack Compose work?
+- Getting started with Jetpack Compose
+
+
