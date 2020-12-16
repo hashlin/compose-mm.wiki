@@ -1,5 +1,3 @@
-# What is Jetpack Compose
-
 Jetpack Compose ဆိုတာ Android အတွက်နောက်ဆုံးပေါ် UI Framework ပါ ။ UI တွေကို XML အစား Jetpack Compose နဲ့ ရေးလို့ရလာပါမယ် ။
 
 Jetpack Compose နဲ့ ရေးတဲ့ Image နဲ့ TextView တစ်ခုပါတဲ့ Layout က ဒီလိုပါ ။
