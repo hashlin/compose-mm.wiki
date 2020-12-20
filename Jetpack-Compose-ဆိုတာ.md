@@ -32,7 +32,7 @@ class SampleActivity : AppCompatActivity {
 
 Jetpack Compose ဟာ Declarative Style နဲ့ ရေးရတဲ့ UI Framework ပါ ။ React, SwiftUI, Flutter တို့လည်း Declarative UI Framework တွေဖြစ်တဲ့အတွက် သူတို့နဲ့ ရေးရတဲ့ပုံစံက ခပ်ဆင်ဆင်တူပါတယ် ။ Jetpack Compose ရဲ့ Lead Developer က React background က လာတဲ့သူဖြစ်ပါတယ် ။
 
-အရင်က XML နဲ့ ရေးရတဲ့ Programming Style ကို Imparative Style လို့ခေါ်တယ် ။ Jetpack Compose ရဲ့ Declarative Style နဲ့ ဘာကွာလဲဆိုတာကို အောက်ကရှင်းပြချက်လေးမှာကြည့်ရင်မြင်သာမယ်လို့ထင်ပါတယ် ။ [ ဒီနမူနာကို Leland Richardson‎ က Android Summit 2019 မှာ ရှင်းပြသွားခဲ့တာပါ ။](https://youtu.be/Q9MtlmmN4Q0?t=524)
+အရင်က XML နဲ့ ရေးရတဲ့ Programming Style ကို Imperative Style လို့ခေါ်တယ် ။ Jetpack Compose ရဲ့ Declarative Style နဲ့ ဘာကွာလဲဆိုတာကို အောက်ကရှင်းပြချက်လေးမှာကြည့်ရင်မြင်သာမယ်လို့ထင်ပါတယ် ။ [ ဒီနမူနာကို Leland Richardson‎ က Android Summit 2019 မှာ ရှင်းပြသွားခဲ့တာပါ ။](https://youtu.be/Q9MtlmmN4Q0?t=524)
 
 ### UI Logic
 <img src="https://raw.githubusercontent.com/hashlin/compose-mm/master/images/imperative_vs_declarative_sample.png" width="600">
