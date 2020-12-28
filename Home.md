@@ -5,7 +5,7 @@ Welcome to the compose-mm wiki!
 ## Jetpack Compose အကြောင်း
 [Jetpack Compose ဆိုတာ](https://github.com/hashlin/compose-mm/wiki/Jetpack-Compose-ဆိုတာ)
 
-ဘာဖြစ်လို့ Jetpack Compose ကိုဖန်တီးခဲ့လဲ ။
+[ဘာလို့ Jetpack Compose ကိုဖန်တီးခဲ့လဲ ။](https://github.com/hashlin/compose-mm/wiki/ဘာလို့-Jetpack-Compose-ကိုဖန်တီးခဲ့လဲ-။)
 
 Jetpack Compose က ဘယ်လို အလုပ်လုပ်သလဲ ။
 
