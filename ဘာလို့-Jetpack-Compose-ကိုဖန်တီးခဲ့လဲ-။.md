@@ -108,8 +108,13 @@ Coupling အကြောင်းပြောရင် Cohesion နဲ့ ယှ
 
 Coupling ကို လျော့ချပြီး Cohesion ကို တိုးလာစေခြင်းအားဖြင့် UI တွေက ပိုပြီး လွတ်လွတ်လပ်လပ်ရှိလာပါတယ် ။ ( တကယ်က UI မှာမှမဟုတ်ပဲဘူး ၊ Coupling ကိုလျော့ပြီး Cohesion ကို တိုးစေတာက ဆော့ဖ်ဝဲဒီဇိုင်းကောင်းတစ်ခုမှရှိသင့်တဲ့ အလေ့အကျင့်ပါပဲ ။ )
 
-Jetpack Compose မှာတော့ XML နဲ့ Kotlin ( or Java ) code နဲ့ ချိတ်ဆက်သုံးဖို့မလိုတော့ဘူး ။ Compose UI Component တွေက function တွေပဲဆိုတော့ အရင်လို Coupling တွေ မရှိတော့ဘူး ။ ID ကို ဘာပေးထားလဲဆိုတာ ပြန်ကြည့်ရတာမျိုးမရှိတော့ဘူးပေါ့ ။   
+Jetpack Compose မှာတော့ XML နဲ့ Kotlin ( or Java ) code နဲ့ ချိတ်ဆက်သုံးဖို့မလိုတော့ဘူး ။ Compose UI Component တွေက function တွေပဲဆိုတော့ အရင်လို Coupling တွေ မရှိတော့ဘူး ။ ID ကို ဘာပေးထားလဲဆိုတာ ပြန်ကြည့်ရတာမျိုးမရှိတော့ဘူးပေါ့ ။  
 
+ပိုပြီးရှင်းအောင်ပြောရရင် `f(x) = UI` လို့ မှတ်ယူလို့ရတယ် ။ ကိုယ်ပေါ်ချင်တဲ့ UI Component လေးတစ်ခုပေါ်ဖို့ Function တစ်ခုခေါ်ပေးရုံပဲ ။
+
+<img src="https://developer.android.com/images/jetpack/compose/mmodel-simple.png" width="600">
+
+Hello World ဆိုတဲ့ စာသားကိုပေါ်ချင်ရင် `Text("Hello World")` လို့ခေါ်ပေးရုံပဲ ။ အဲဒီတော့ Activity, Fragment နဲ့ UI Component နှစ်ခုကြားကချိတ်ဆက်မှုက ပေါ်ချင်တဲ့စာသားကို parameter pass လုပ်ပေးတာကလွဲလို့ ကျန်တာလုံးဝမရှိတော့ဘူးပေါ့ ။
 ***
 
 > တကယ်တော့ Jetpack Compose က နောက်ကွယ်မှာ View ကိုပဲသုံးထားတာပါ ။ ရေးလိုက်တဲ့ Jetpack Compose's Composable function တွေက [AndroidComposeView](https://cs.android.com/androidx/platform/frameworks/support/+/androidx-master-dev:compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/platform/AndroidComposeView.kt?q=AndroidComposeView) ဆိုတဲ့ View ပေါ်မှာ သွားပြီးပြပေးတာပါ ။ ပိုရှင်းအောင်ပြောရရင် Jetpack Compose က Legacy View Architecture တစ်ခုလုံးကို ပြန်ရေးတာမဟုတ်ပါဘူး ။ နောက်ကွယ်မှာသုံးထားတဲ့ View ရဲ့ ရှုပ်ထွေးမှုတွေကို သိစရာမလိုတော့အောင် ၊ Developer တွေအတွက် ပိုပြီးအသုံးပြုရလွယ်အောင် ဖန်တီးပေးလိုက်တာပါ ။
